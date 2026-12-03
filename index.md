@@ -1,3 +1,4 @@
 # Index SECTION !!!!!!
 
-Test text, enjoying UCSD so far 😎
+**Click this link to see the real page.**
+
